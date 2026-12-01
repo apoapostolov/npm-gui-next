@@ -6,7 +6,7 @@ All notable user-facing changes in `npm-gui-next` are documented here.
 
 ### Fixed
 
-- Updated `react-router-dom` and `react-router` to 7.18.4 to clear published security advisories.
+- Updated `react-router-dom` and `react-router` to 7.18.5 to clear published security advisories.
 
 ## 5.0.1
 
